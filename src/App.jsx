@@ -78,7 +78,7 @@ function App() {
 
       {/* HERO SECTION */}
       <Box sx={{ width: '100%', color: '#FFFFFF', pt: { xs: 6, md: 12 }, pb: { xs: 8, md: 14 } }}>
-  <Container maxWidth="lg">
+  <Container maxWidth="xl">
     <Grid container spacing={8} alignItems="center">
       
       {/* Shifted width to 6 columns and offset by 1 to create luxurious breathing room on the left */}
@@ -183,7 +183,7 @@ function App() {
 
       {/* PROBLEM STATEMENT AND SOLUTION */}
       <Box sx={{ width: '90%', pb: 6, margin: '0 auto' }}>
-        <Container maxWidth="lg">
+        <Container maxWidth="xl">
           <Box sx={{ textAlign: 'center', mb: 8 }}>
             <Typography 
               variant='h2' 
@@ -321,7 +321,7 @@ function App() {
 
       {/* WORKFLOW SECTION */}
       <Box sx={{ backgroundColor: surfaceBg, width: '100%', pt: 12 }}>
-        <Container>
+        <Container maxWidth="xl">
           <Typography 
             variant='h4' 
             align='center' 
@@ -351,21 +351,21 @@ function App() {
             </Grid>
             <Grid size={{ xs: 12, md: 6 }} sx={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
             
-              <Paper elevation={0} sx={{ border: `1px solid ${structuralBorder}`, backgroundColor: baseBg, mb: 2, p: 3.5, borderRadius: '10px', width: {xs: '90%', md: '60%'} }}>
+              <Paper elevation={0} sx={{ border: `1px solid ${structuralBorder}`, backgroundColor: baseBg, mb: 2, p: 3.5, borderRadius: '10px', width: {xs: '90%', md: '80%'} }}>
                 <Typography variant='h5' sx={{ fontWeight: 800, color: brandCyan, fontSize: '1.2rem', letterSpacing: '0.05em', textTransform: 'uppercase', mb: 1 }}>Capture</Typography>
                 <Typography variant='body1' sx={{ color: '#A0A0A0', lineHeight: 1.6 }}>The technician documents the vehicle health on the bay floor, noting specific components that require attention.</Typography>
               </Paper>
               
               <SouthIcon sx={{ color: '#404040', my: 1, fontSize: '2rem' }}/>
               
-              <Paper elevation={0} sx={{ border: `1px solid ${structuralBorder}`, backgroundColor: baseBg, my: 1, p: 3.5, borderRadius: '10px', width: {xs: '90%', md: '60%'} }}>
+              <Paper elevation={0} sx={{ border: `1px solid ${structuralBorder}`, backgroundColor: baseBg, my: 1, p: 3.5, borderRadius: '10px', width: {xs: '90%', md: '80%'} }}>
                 <Typography variant='h5' sx={{ fontWeight: 800, color: brandCyan, fontSize: '1.2rem', letterSpacing: '0.05em', textTransform: 'uppercase', mb: 1 }}>Standardize</Typography>
                 <Typography variant='body1' sx={{ color: '#A0A0A0', lineHeight: 1.6 }}>The WrenchView engine processes the media, isolating the visual data and generating a clear corporate-approved voice narrative that clearly explains the engineering behind the recommended repair.</Typography>
               </Paper>
               
               <SouthIcon sx={{ color: '#404040', my: 1, fontSize: '2rem' }} />
               
-              <Paper elevation={0} sx={{ border: `1px solid ${structuralBorder}`, backgroundColor: baseBg, mt: 2, p: 3.5, borderRadius: '10px', width: {xs: '90%', md: '60%'} }}>
+              <Paper elevation={0} sx={{ border: `1px solid ${structuralBorder}`, backgroundColor: baseBg, mt: 2, p: 3.5, borderRadius: '10px', width: {xs: '90%', md: '80%'} }}>
                 <Typography variant='h5' sx={{ fontWeight: 800, color: brandCyan, fontSize: '1.2rem', letterSpacing: '0.05em', textTransform: 'uppercase', mb: 1 }}>Transmit & Convert</Typography>
                 <Typography variant='body1' sx={{ color: '#A0A0A0', lineHeight: 1.6 }}>The service advisor reviews and dispatches a secure, dealership branded interactive link via SMS or email, allowing the client to approve repairs seamlessly from their own device.</Typography>
               </Paper>
@@ -373,7 +373,7 @@ function App() {
               <Button 
                 variant="contained" 
                 sx={{ 
-                  width: {xs: '100%', md: '65%'},
+                  width: {xs: '100%', md: '90%'},
                   py: 2, 
                   mt: 5, 
                   backgroundColor: brandCyan, 
@@ -394,7 +394,7 @@ function App() {
 
       {/* ENTERPRISE CORE CAPABILITIES */}
       <Box sx={{ py: 12 }}>
-        <Container maxWidth="lg">
+        <Container maxWidth="xl">
           <Box sx={{ textAlign: 'center', mb: 6 }}>
             <Typography variant='h4' sx={{ fontWeight: 900, color: '#FFFFFF', fontSize: '2.5rem', letterSpacing: '-0.02em', mb: 1.5 }} align='center'>Institutional Scale. Quantifiable Impact.</Typography>
             <Typography variant='h6' align='center' sx={{ color: '#A0A0A0', fontWeight: 400, maxWidth: '700px', mx: 'auto', fontSize: '1.1rem' }}>The structural framework driving compliance, liability mitigation, and fixed-ops performance.</Typography>

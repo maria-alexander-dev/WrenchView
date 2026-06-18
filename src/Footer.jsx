@@ -60,7 +60,7 @@ function ContactUs() {
         backgroundColor: baseBg,
       }}
     >
-      <Container maxWidth="lg">
+      <Container maxWidth="xl">
         <Grid container spacing={8} alignItems="stretch">
           
           {/* LEFT COLUMN: ARCHITECTURAL COPY & DIRECT LINKS */}

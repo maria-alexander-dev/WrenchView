@@ -77,7 +77,7 @@ function Highlights() {
         borderBottom: `1px solid ${structuralBorder}`
       }}
     >
-      <Container maxWidth="lg">
+      <Container maxWidth="xl">
         <Box sx={{ mb: 8, textAlign: 'center' }}>
           <Typography 
             variant='h3' 
