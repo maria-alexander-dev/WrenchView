@@ -3,6 +3,7 @@ import logo from './assets/WrenchView_Logo_Full.png';
 import customerProblemImg from './assets/problem_commuincation_angrycustomer.jpg';
 import customerSolutionImg from './assets/solution_happycustomer.jpg';
 import workflowImg from './assets/workflow.png';
+import userFlowMech from './assets/proposedworkflow_user_mechanic_app.png'
 import Highlights from './Highlights';
 import Footer from './Footer';
 
@@ -120,11 +121,14 @@ function App() {
         >
           WrenchView standardizes the service bay communication for elite dealerships. Capture vehicle multi-point inspection on video, apply professional AI narration that mirrors your brand voice, and deliver a seamless, high-converting digital consulting experience directly to the customer.
         </Typography>
-        
+        <Typography variant='h6' sx={{my: 3, fontWeight: 'bold'}}>NOTE: This informative webpage is not optimized and buttons, links, etc. may not work. This project is currently in development. Mobile app and web page are actively being updated and this page is currently a proof of concept/portfolio piece showcasing what I'm currently working on.</Typography>
         <Box sx={{ maxWidth: '520px', width: '100%' }}>
           <Grid container spacing={2}>
             <Grid size={6}>
-              <Button 
+            <Button 
+                component='a'
+                href={userFlowMech}
+                target='_blank'
                 variant="contained" 
                 sx={{ 
                   width: '100%', 
@@ -139,7 +143,7 @@ function App() {
                   '&:hover': { backgroundColor: '#FFFFFF', transform: 'translateY(-1px)' }
                 }}
               >
-                START YOUR FREE PILOT
+                Proposed User Flow (user: mechanic)
               </Button>
             </Grid>
             <Grid size={6}>
